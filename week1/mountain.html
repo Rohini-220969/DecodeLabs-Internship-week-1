@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mountain Adventure</title>
+    <link rel="stylesheet" href="travelling.css">
+    
+</head>
+<body>
+<section class="tour-detail">
+    <img src="images/mountain.jpeg" alt="Mountain Adventure">
+    <div class="detail-content">
+        <h1>Mountain Adventure</h1>
+        <p>
+            Experience breathtaking mountain landscapes, scenic hiking trails,
+            fresh air, and unforgettable adventures in nature.
+        </p>
+        <h3>Package Includes</h3>
+        <ul>
+            <li>4 Nights & 5 Days</li>
+            <li>Luxury Accommodation</li>
+            <li>Breakfast & Dinner</li>
+            <li>Professional Guide</li>
+            <li>Adventure Activities</li>
+        </ul>
+        <section class="booking-section">
+    <h2>Book Your Adventure</h2>
+
+    <form id="bookingForm">
+     <label>Location</label>
+        <select id="location">
+            <option value="">Select Location</option>
+            <option>Himalayas</option>
+            <option>swizerland</option>
+            <option>Rocky Mountains</option>
+        </select>
+        <label>Number of Members</label>
+        <input type="number" id="members" min="1" placeholder="Enter members">
+        <label>Price Per Person</label>
+        <input type="text" id="price" value="15000" readonly>
+        <label>Total Amount</label>
+        <input type="text" id="totalAmount" readonly>
+        <button class="button" type="submit">Book Now</button>
+    </form>
+
+    <p id="bookingMsg"></p>
+
+</section>
+        <button><a href="travel.html" class="tour-btn">Back to Home</a></button>
+    </div>
+
+</section>
+<script>
+const membersInput = document.getElementById("members");
+const totalAmount = document.getElementById("totalAmount");
+const pricePerPerson = 15000;
+membersInput.addEventListener("input", () => {
+    const members = membersInput.value;
+    totalAmount.value = members * pricePerPerson;
+
+});
+const bookingForm = document.getElementById("bookingForm");
+bookingForm.addEventListener("submit", (e) => {
+   e.preventDefault();
+
+    const location = document.getElementById("location").value;
+    const members = document.getElementById("members").value;
+    if(location === ""){
+        alert("Please select a location");
+        return;
+    }
+
+    if(members < 1){
+        alert("Please enter valid members");
+        return;
+    }
+    document.getElementById("bookingMsg").textContent =
+    `Booking Confirmed for ${members} member(s)!`;
+
+    bookingForm.reset();
+    totalAmount.value = "";
+});
+</script>
+
+</body>
+</html>

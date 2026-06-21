@@ -1,0 +1,353 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.main {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)), url("images/traveller.avif");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #E67E22;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: #E67E22;
+}
+
+.content {
+    text-align: center;
+    margin-top: 180px;
+}
+
+.content h1 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 24px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    background: #E67E22;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+button:hover {
+    background: #2E5E4E;
+}
+
+.destinations {
+    padding: 80px 10%;
+    background: #F4F1EA;
+
+}
+
+.destinations h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 40px;
+    color: #1E3A5F;
+}
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.destination-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    text-align: center;
+
+}
+
+.destination-card:hover {
+    transform: translateY(-10px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+.destination-card .tour-btn {
+    display: block;
+    width: 150px;
+    margin: 15px auto 20px;
+}
+
+.destination-card h3 {
+    text-align: center;
+    padding: 15px;
+    color: #1E3A5F;
+}
+
+.destination-card p {
+    text-align: center;
+    padding: 0 15px 20px;
+    color: #555;
+}
+
+.tours {
+    padding: 80px 10%;
+    background: #F8F5F0;
+    text-align: center;
+}
+
+.tours h2 {
+    font-size: 42px;
+    color: #2E5E4E;
+    margin-bottom: 50px;
+}
+
+.tour-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.tour-card {
+    width: 320px;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.4s;
+}
+
+.tour-card:hover {
+    transform: translateY(-10px);
+}
+
+.tour-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tour-content {
+    padding: 20px;
+}
+
+.tour-content h3 {
+    color: #2E5E4E;
+    margin-bottom: 10px;
+}
+
+.tour-content p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.tour-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #E67E22;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+
+}
+
+.tour-btn:hover {
+    background: #2E5E4E;
+}
+
+.gallery {
+    padding: 80px 10%;
+    text-align: center;
+    background: #F8F5F0;
+}
+
+.gallery h2 {
+    font-size: 40px;
+    color: #2c3E50;
+    margin-bottom: 50px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.05);
+}
+
+.contact {
+    padding: 80px 10%;
+    background: #F8F5F0;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 40px;
+    color: #2E5E4E;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+form textarea {
+    height: 150px;
+}
+
+form button {
+    background: #E67E22;
+    color: white;
+}
+
+#errorMsg {
+    color: #2E5E4E;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #2c3E50;
+    ;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #E67E22
+}
+
+.copyright {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background: rgba(44, 62, 80, 0.95);
+    z-index: 1000;
+}
+
+.why-us {
+    padding: 80px 10%;
+    background: #F4F1EA;
+    text-align: center;
+}
+
+.why-us h2 {
+    font-size: 40px;
+    color: #1E3A5F;
+    margin-bottom: 50px;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.why-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+}
+
+.why-card h3 {
+    color: #E67E22;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.why-card p {
+    color: #555;
+    line-height: 1.6;
+}

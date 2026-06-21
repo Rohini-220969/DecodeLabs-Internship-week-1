@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelling</title>
+    <link rel="stylesheet" href="travel.css">
+    <script src="travel.js"></script>
+</head>
+<body>
+    <div class="main" id="home">
+    <header>
+        <nav>
+            <div class="logo">TravelX</div>
+
+            <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+             </ul>
+        </nav>
+    </header>
+    <main>
+    <section  class="hero">
+        <div class="content">
+            <h1>Adventure Awaits You</h1>
+            <p>"Life is short and the world is wide.
+            Start your journey today."</p>
+            <button><a href="#tours">Discover More</a></button>
+        </div>
+
+    </section>
+</div>
+<section id="destinations" class="destinations">
+    <h2>Popular Dreamscapes</h2>
+    <div class="destination-container">
+        <article class="destination-card">
+            <img src="images/paris.jpeg" alt="Paris">
+            <h3>Paris</h3>
+            <p>The city of love and lights.</p>
+            <a href="city.html?location=Paris" class="tour-btn">
+        Book Now
+    </a>
+        </article>
+        <article class="destination-card">
+            <img src="images/bali.jpeg" alt="Bali">
+            <h3>Bali</h3>
+            <p>A tropical paradise for travelers.</p>
+            <a href="beach.html?location=Bali" class="tour-btn">
+    Book Now
+</a>
+        </article>
+        <article class="destination-card">
+            <img src="images/swizerland.jpg" alt="Switzerland">
+            <h3>Switzerland</h3>
+            <p>Experience breathtaking mountains.</p>
+            <a href="mountain.html?location=Switzerland" class="tour-btn">
+    Book Now
+</a>
+        </article>
+    </div>
+</section>
+<section class="tours" id="tours">
+    <h2>Popular Tours</h2>
+    <div class="tour-container">
+        <div class="tour-card">
+            <img src="images/mountain.jpeg" alt="Mountain Adventure">
+            <div class="tour-content">
+                <h3>Mountain Adventure</h3>
+                <p>Explore breathtaking mountain landscapes and scenic trails.</p>
+                <a href="mountain.html" class="tour-btn">View Details</a>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="images/beach.jpeg" alt="Beach Escape">
+             <div class="tour-content">
+                <h3>Beach Escape</h3>
+                <p>Relax on golden beaches and enjoy crystal-clear waters.</p>
+                <a href="beach.html" class="tour-btn">View Details</a>
+            </div>
+        </div>
+        <div class="tour-card">
+            <img src="images/city.jpg" alt="City Explorer">
+            <div class="tour-content">
+                <h3>City Explorer</h3>
+                <p>Discover famous landmarks, culture, and local cuisine.</p>
+                <a href="city.html" class="tour-btn">View Details</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="gallery" id="gallery">
+    <h2>Travel Gallery</h2>
+    <div class="gallery-container">
+        <img src="images/travel1.jpeg">
+        <img src="images/travel2.jpeg">
+        <img src="images/travel3.jpeg">
+        <img src="images/travel4.jpeg">
+    </div>
+</section>
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="message" placeholder="Your Message"></textarea>
+    <p id="errorMsg"></p>
+    <button type="submit">Send Message</button>
+
+</form>
+
+</section>
+<section class="why-us">
+    <h2>Why Choose Us?</h2>
+    <div class="why-container">
+        <div class="why-card">
+            <h3> Best Destinations</h3>
+            <p>
+                Discover handpicked destinations that offer unforgettable experiences.
+            </p>
+        </div>
+        <div class="why-card">
+            <h3> Affordable Packages</h3>
+            <p>
+                Enjoy premium travel experiences at budget-friendly prices.
+            </p>
+        </div>
+        <div class="why-card">
+            <h3> Safe & Secure</h3>
+            <p>
+                Your safety and comfort are our top priorities throughout your journey.
+            </p>
+        </div>
+        <div class="why-card">
+            <h3> 24/7 Support</h3>
+            <p>
+                Our dedicated team is always available to assist you anytime.
+            </p>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer>
+    <h3>TravelX</h3>
+    <p>Explore the world with us.</p>
+    <p class="copyright">
+        &copy; <span id="year"></span>TravelX. All Rights Reserved.
+    </p>
+</footer>
+</body>
+</html>
